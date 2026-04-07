@@ -1,0 +1,73 @@
+:root {
+    --spring-green: #f4faf6; 
+    --leaf-green: #6b8e23;   
+    --blossom-pink: #fce4ec; 
+    --text-main: #333;    
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--spring-green);
+    color: var(--text-main);
+    font-family: 'Noto Sans SC', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* 头部 */
+.compact-header h1 { font-size: 2.2rem; color: var(--leaf-green); margin: 0; }
+.compact-header p { font-size: 1.05rem; margin: 8px 0; color: #444; }
+
+/* 状态栏 */
+.status-bar {
+    background: var(--white);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+.status-info { display: flex; gap: 20px; font-size: 0.95rem; color: #555; align-items: center; flex-wrap: wrap; }
+.work-tip { color: #888; font-style: italic; font-size: 0.9rem; }
+.tag { background: var(--blossom-pink); padding: 2px 10px; border-radius: 12px; font-size: 0.85rem; color: #d81b60; margin-left: auto; }
+
+/* 标题区 */
+.section { margin-bottom: 25px; }
+.category-title {
+    color: var(--leaf-green);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(107, 142, 35, 0.15);
+}
+
+/* 教育：两行垂直，字号统一 */
+.edu-list { display: flex; flex-direction: column; gap: 8px; }
+.edu-item { background: #fff; padding: 12px 18px; border-radius: 8px; font-size: 1rem; display: flex; align-items: center; gap: 20px; }
+.time-label { color: var(--leaf-green); font-weight: 500; min-width: 100px; font-size: 1rem; }
+.edu-main { color: #333; }
+
+/* 时间轴 */
+.timeline { position: relative; padding-left: 20px; border-left: 1px solid rgba(107, 142, 35, 0.2); }
+.timeline-item { position: relative; margin-bottom: 20px; }
+.timeline-item::after {
+    content: ''; position: absolute; left: -23.5px; top: 12px; width: 6px; height: 6px; background: var(--leaf-green); border-radius: 50%;
+}
+
+/* 卡片 */
+.content-card { background: #fff; padding: 20px 24px; border-radius: 10px; box-shadow: 0 1px 5px rgba(0,0,0,0.02); }
+.card-header h3 { margin: 0; font-size: 1.2rem; color: #222; }
+.summary-text { font-size: 1rem; color: #444; margin-top: 8px; border-left: 3px solid var(--leaf-green); padding-left: 12px; }
+
+.card-body { margin-top: 15px; }
+.card-body p { font-size: 0.95rem; margin-bottom: 8px; color: #444; }
+
+/* 标签 */
+.tag-group { margin-top: 15px; }
+.tag-item { background: #f5f5f5; padding: 2px 10px; border-radius: 4px; font-size: 0.85rem; color: #666; margin-right: 8px; display: inline-block; }
+
+footer { text-align: center; margin-top: 40px; opacity: 0.3; font-size: 0.9rem; }
